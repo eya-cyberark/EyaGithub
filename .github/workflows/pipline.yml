@@ -19,9 +19,8 @@ jobs:
           account: conjur
           authn_id: EyaGithub
           secrets: |
-            data/vault/AAM_Deposits_APP/truffle/username|WORKLOAD_NAME;data/vault/AAM_Deposits_APP/truffle/address|ADDRESS
+            data/vault/AAM_AWAIS-PROD/awais-prod/address|ADDRESS
       - name: Testing Credentials
         run: |
-          echo "$WORKLOAD_NAME"
-          echo "$API_KEY"
           echo "$ADDRESS"
+
